@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f9;
+    color: #333;
+}
+ h1, h2, h3 {
+    color: #b33939; 
+    margin-bottom: 0.75em;
+}
+h1 {
+    font-size: 2.5em;
+    text-align: center;
+}
+
+h2 {
+    font-size: 1.8em;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+.main-navigation {
+    position: sticky;
+    top: 0;
+    background-color: #cc0000;
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+    z-index: 1000;
+}
+.nav-link {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 0 10px;
+    font-weight: bold;
+    transition: background-color 0.4s ease;
+}
+.nav-link:hover {
+    background-color: #406020;
+    border-radius: 5px;
+}
+
+.hero-section {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+    border-radius: 10px;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-content p {
+    margin: 20px 0 30px;
+    font-size: 1.1em;
+    color: #555;
+}
+
+.hero-content img {
+    width: 100%;
+    max-width: 600px; 
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+/*
+
+4. Badges (Temps/Portions)
+
+*/
+#infos {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* Espace entre les badges */
+    padding: 20px 20px;
+    margin: 20px auto ;
+    max-width: 800px;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.05);
+}
+
+.timing, .cook-time, .servings {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 15px;
+    border-radius: 8px;
+    width: 150px; 
+}
+
+.timing {
+    background-color: #fff0d9; 
+}
+.cook-time {
+    background-color: #ffe6e6;
+}
+.servings {
+    background-color: #e0f8e0; 
+}
+
+.timing .label, .cook-time .label, .servings .label {
+    text-transform: uppercase;
+    font-size: 0.8em;
+    color: #777;
+    margin-bottom: 5px;
+}
+
+.timing p, .cook-time p, .servings p {
+    font-style: normal; 
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #b33939;
+}
+
+/*
+5. Ingrédients et Instructions
+*/
+#ingredients, #instructions {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 80px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.ingredients h3 {
+    color: #555;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+
+.ingredients label {
+    display: inline-block;
+    padding: 8px 0;
+    padding-left: 5px; 
+}
+
+
+
+input[type="checkbox"]:checked {
+    margin-right: 5px;
+    transform: scale(1.4); 
+    accent-color: #b33939; 
+}
+
+/* Style des instructions */
+.instructions p {
+    margin: 15px 0;
+    padding-left: 20px;
+    border-left: 2px solid #f0ad4e; 
+}
+
+.instructions i {
+    font-weight: bold;
+    color: #b33939;
+    font-style: italic;
+}
